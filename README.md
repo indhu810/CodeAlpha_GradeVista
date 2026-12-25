@@ -51,6 +51,7 @@ README and 6 screenshots documenting the Java project.
 
 - LinkedIn: https://www.linkedin.com/in/indhu-k-278530346
 - GitHub: https://github.com/indhu810
+- Portfolio: https://indhu810.github.io/
 - Repository: https://github.com/indhu810/CodeAlpha_GradeVista
 
 ---
